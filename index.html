@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>مناقشة المشاريع النهائية</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="wrap brand">
+      <span class="logo" aria-hidden="true">▦</span>
+      <div><h1>مناقشة المشاريع النهائية</h1><p>احجز موعد مناقشة مشروعك مع محاضر المساق.</p></div>
+    </div>
+  </header>
+  <main class="wrap">
+    <nav id="steps" aria-label="مراحل الحجز"></nav>
+    <section class="panel">
+      <div class="head"><h2 id="title"></h2><p id="subtitle"></p></div>
+      <p id="message" role="status" hidden></p>
+      <div id="cards" class="cards"></div>
+      <div id="booking" class="booking" hidden>
+        <div>
+          <div class="row"><h3>الفترات الزمنية</h3><small id="duration"></small></div>
+          <div id="slots" class="slots"></div>
+          <div class="legend"><span class="free">متاح</span><span class="busy">محجوز</span><span class="rest">استراحة</span></div>
+        </div>
+        <aside class="side">
+          <div id="empty"><span class="clock" aria-hidden="true">◷</span><h3>اختر فترة متاحة</h3><p>سيظهر نموذج تسجيل بيانات الطالب هنا.</p></div>
+          <form id="form" novalidate hidden>
+            <h3>بيانات الطالب</h3>
+            <p class="chosen">الموعد المختار <bdi id="chosen" dir="ltr"></bdi></p>
+            <label for="name">الاسم الكامل <span class="req" aria-hidden="true">*</span></label>
+            <input id="name" required minlength="3" maxlength="100" pattern="[\u0621-\u0652A-Za-z ]+">
+            <small class="error"></small>
+            <label for="studentId">الرقم الجامعي <span class="req" aria-hidden="true">*</span></label>
+            <input id="studentId" required maxlength="10" pattern="[0-9]{10}" inputmode="numeric">
+            <small class="error"></small>
+            <label for="email">البريد الإلكتروني <span class="req" aria-hidden="true">*</span></label>
+            <input id="email" type="email" required maxlength="100" dir="ltr">
+            <small class="error"></small>
+            <label for="project">عنوان المشروع <span class="req" aria-hidden="true">*</span></label>
+            <input id="project" required minlength="5" maxlength="100">
+            <small class="error"></small>
+            <button class="btn">تأكيد الحجز</button>
+          </form>
+        </aside>
+      </div>
+      <button id="back" class="link" type="button"></button>
+    </section>
+    <footer>جميع الحقوق محفوظة لدى جامعة الأقصى بغزة.</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
